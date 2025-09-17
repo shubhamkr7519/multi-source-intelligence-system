@@ -61,8 +61,8 @@ Frontend (React) → API Gateway (FastAPI) → Service Layer → Data Layer
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
-   cd finance-intelligence-chat
+   git clone https://github.com/shubhamkr7519/multi-source-intelligence-system.git
+   cd multi-source-intelligence-system 
    ```
 
 2. **Environment Configuration**

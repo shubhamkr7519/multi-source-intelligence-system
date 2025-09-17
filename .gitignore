@@ -206,10 +206,6 @@ docs/build/
 
 # Documentation generation files
 Finance_Intelligence_Chat_System_Documentation.md
-Finance_Intelligence_Chat_System_Documentation.docx
-convert_to_docx.py
-requirements_docx.txt
-create_documentation.sh
 
 # Backup files
 *.bak
