@@ -1,0 +1,3 @@
+-- Initialize database for RAG system
+-- The database 'rag_db' is already created by docker-compose environment variables
+-- The application will create its own tables through SQLAlchemy
