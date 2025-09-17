@@ -18,8 +18,8 @@ This guide will help you set up the Finance Intelligence Chat System on your loc
 
 ### 1. Clone the Repository
 ```bash
-git clone <repository-url>
-cd finance-intelligence-chat
+git remote add origin https://github.com/shubhamkr7519/multi-source-intelligence-system.git
+cd multi-source-intelligence-system 
 ```
 
 ### 2. Environment Configuration
